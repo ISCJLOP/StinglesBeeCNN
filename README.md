@@ -6,4 +6,6 @@ La CNN ha sido entrenada con una **colección curada de imágenes** para clasifi
 
 ---
 
-#Try BEETAP <link>: https://beetap.eduticstap.com.mx/</link>
+## Try BEETAP <link>: https://beetap.eduticstap.com.mx/</link>
+
+## Knowledge Base and photographies <link>: https://www.museocostarica.go.cr/nuestro-trabajo/investigaciones/historia-natural/abejas-sin-aguijon/diversidad/album-de-meliponini-en-el-museo-nacional/</link>
